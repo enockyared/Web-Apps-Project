@@ -1,5 +1,4 @@
-rich>=13.0.0
-sqlalchemy
-pymysql
-pytest
-pytest-cov
+Flask==3.1.2
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.44
+PyMySQL==1.1.2
